@@ -56,7 +56,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 1rem; }
 
 /* Galerie */
 .galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1rem; }
-.carte-perso { background: rgba(23,28,64,.8); border: 1px solid rgba(200,206,227,.2); border-radius: 14px; padding: .6rem .6rem 1rem; color: var(--creme); cursor: pointer; text-align: center; font: inherit; transition: .25s; }
+.carte-perso { display: flex; flex-direction: column; justify-content: flex-start; background: rgba(23,28,64,.8); border: 1px solid rgba(200,206,227,.2); border-radius: 14px; padding: .6rem .6rem 1rem; color: var(--creme); cursor: pointer; text-align: center; font: inherit; transition: .25s; }
 .carte-perso:hover { transform: translateY(-4px); border-color: var(--lanterne); box-shadow: 0 10px 30px rgba(240,138,60,.2); }
 .carte-perso h3 { font: 700 1.1rem var(--titre); margin: .6rem 0 0; letter-spacing: .06em; }
 .carte-perso p { margin: .1rem 0 0; font-size: .95rem; color: var(--argent); font-style: italic; }
