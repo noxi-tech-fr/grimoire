@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Grimoire de Séléna</title>
+  <meta name="description" content="L'univers interactif du roman « Séléna ~ Captive de la tempête ~ » : carte d'Astraleth, personnages et conversations, sans spoiler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orage" aria-hidden="true"></div>
+  <header class="entete">
+    <p class="sur-titre">Le Grimoire de</p>
+    <h1>Séléna</h1>
+    <p class="sous-titre">~ Captive de la tempête ~</p>
+    <label class="lecture">
+      <span>🏮 J'en suis à</span>
+      <select id="chapitre"></select>
+    </label>
+    <p class="promesse">Le grimoire ne te révèle que ce que tu as déjà lu.</p>
+    <nav class="onglets" role="tablist">
+      <button role="tab" data-salle="carte" aria-selected="true">🗺️ La carte</button>
+      <button role="tab" data-salle="persos" aria-selected="false">📜 Les personnages</button>
+      <button role="tab" data-salle="parler" aria-selected="false">🕯️ Parler à…</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="salle-carte" class="salle">
+      <div class="carte-cadre">
+        <div class="carte" id="carte">
+          <img src="img/carte-astraleth.jpg" alt="Carte d'Astraleth : Ulvaren, Elenmyr, Solvane, Nyxhal et Ignaris" width="1536" height="1024">
+        </div>
+        <aside class="lieu" id="lieu"><p class="indice">Touche une lanterne sur la carte pour découvrir un lieu.</p></aside>
+      </div>
+    </section>
+
+    <section id="salle-persos" class="salle" hidden>
+      <div class="galerie" id="galerie"></div>
+      <h2 class="titre-section">Les liens</h2>
+      <svg id="liens" class="liens" viewBox="0 0 600 420" role="img" aria-label="Liens entre les personnages"></svg>
+    </section>
+
+    <section id="salle-parler" class="salle" hidden>
+      <div class="choix-perso" id="choix-perso"></div>
+      <div class="chat">
+        <div class="fil" id="fil" aria-live="polite"></div>
+        <div class="suggestions" id="suggestions"></div>
+        <form id="form-chat" class="saisie">
+          <input id="question" autocomplete="off" maxlength="400" placeholder="Pose ta question…">
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="fiche" class="fiche"></dialog>
+
+  <footer class="pied">
+    <p><em>Le code calcule, l'IA restitue, l'autrice valide.</em></p>
+    <p>Univers et personnages © Justine Combeau · <a href="https://mon-portfolio-justine-combeau.vercel.app" target="_blank" rel="noopener">Portfolio</a> · <a href="https://github.com/noxi-tech-fr/grimoire" target="_blank" rel="noopener">Code</a></p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
