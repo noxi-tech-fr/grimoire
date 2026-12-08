@@ -105,7 +105,7 @@ blockquote { margin: 0 0 1rem; padding: .6rem 1rem; border-left: 3px solid var(-
 .suggestions { display: flex; flex-wrap: wrap; gap: .4rem; margin: .7rem 0; }
 .suggestion { font-size: .8rem; padding: .4rem .8rem; }
 .saisie { display: flex; gap: .5rem; }
-.saisie input { flex: 1; font: 1.1rem var(--texte); color: var(--creme); background: var(--nuit); border: 1px solid rgba(201,198,220,.3); border-radius: 999px; padding: .6rem 1rem; }
+.saisie input { flex: 1; min-width: 0; font: 1.1rem var(--texte); color: var(--creme); background: var(--nuit); border: 1px solid rgba(201,198,220,.3); border-radius: 999px; padding: .6rem 1rem; }
 .saisie input:focus { outline: 2px solid var(--lanterne); }
 
 .pied { text-align: center; color: var(--argent); padding: 2rem 1rem 3rem; font-size: 1rem; }
